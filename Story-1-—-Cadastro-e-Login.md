@@ -1,5 +1,10 @@
 # História:
-Como usuário, quero criar uma conta e fazer login, para acessar minha biblioteca pessoal com segurança e gerenciar meus livros.
+
+Cadastro e login de usuário para acesso à biblioteca pessoal
+Como usuário
+Quero criar uma conta e fazer login
+Para acessar minha biblioteca pessoal com segurança e gerenciar meus livros.
+
 
 # Descrição funcional:
 A API deve permitir o cadastro de um novo usuário com nome, username, e-mail e senha. Após o cadastro, o usuário deve conseguir fazer login com e-mail e senha e receber um token JWT para acessar rotas protegidas.
