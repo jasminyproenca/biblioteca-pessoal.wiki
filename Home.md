@@ -19,13 +19,14 @@ Este projeto foi construído como parte do meu portfólio, com forte foco em boa
 Navegue pelos links abaixo (ou pela barra lateral direita) para entender como o projeto foi planejado e estruturado:
 
 ### 📌 Visão Geral
-* [[ [EPIC] Sistema de Gestão de Biblioteca ]] - Visão geral do escopo, requisitos não-funcionais e os grandes objetivos do sistema.
+Visão geral do escopo, requisitos não-funcionais e os grandes objetivos do sistema
+* [[EPIC] Sistema de Gestão de Biblioteca](https://github.com/jasminyproenca/biblioteca-pessoal/wiki/%5BEPIC%5D-Sistema-de-Gest%C3%A3o-de-Biblioteca-Pessoal-com-autentica%C3%A7%C3%A3o-e-controle-de-livros)
 
 ### 📖 Histórias de Usuário (User Stories)
 O detalhamento das funcionalidades e regras de negócio:
-* [[ User Story 1 — Cadastro e Login ]]
-* [[ User Story 2 — Gerenciar Livros ]]
-* [[ User Story 3 — Gerenciar Wishlist ]]
+* [[ User Story 1 — Cadastro e Login ]](https://github.com/jasminyproenca/biblioteca-pessoal/wiki/User-Story-1-%E2%80%94-Cadastro-e-Login)
+* [[ User Story 2 — Gerenciar Livros ]](https://github.com/jasminyproenca/biblioteca-pessoal/wiki/User-Story-2-%E2%80%94-Gerenciar-Livros)
+* [[ User Story 3 — Gerenciar Wishlist ]](https://github.com/jasminyproenca/biblioteca-pessoal/wiki/User-Story-3-%E2%80%94-Gerenciar-Wishlist)
 
 ---
 
