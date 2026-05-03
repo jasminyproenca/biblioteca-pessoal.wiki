@@ -58,6 +58,7 @@ O **Gestão de Biblioteca Pessoal** é uma aplicação web Fullstack desenvolvid
 
 ### 🧪 Qualidade de Software
 - [[Testes e Qualidade de Software]] — Política, Estratégia, Plano e Relatório de Sessão
+- [[Análise de Riscos (PRISMA)]] — Matriz de risco e estratégia baseada em priorização
 - [[Como Executar os Testes]] — Guia prático para rodar Cypress, Supertest e K6
 
 ---
@@ -71,6 +72,7 @@ Esta Wiki demonstra minha capacidade de:
 - ✅ **Definir regras de negócio** e validações de forma explícita
 - ✅ **Aplicar Definition of Done** por funcionalidade
 - ✅ **Documentar formalmente** seguindo padrões como ISO 29119
+- ✅ **Priorizar testes com base em risco** usando a abordagem PRISMA
 - ✅ **Planejar e executar testes** em múltiplos níveis (E2E, Integração, Performance)
 
 > 💡 O código está disponível no repositório e todo o processo de desenvolvimento foi documentado aqui antes de qualquer linha ser escrita.
