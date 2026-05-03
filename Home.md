@@ -12,7 +12,7 @@ Este projeto foi construído como parte do meu portfólio, com forte foco em boa
 
 *   **Backend:** Node.js, Express, JWT (Autenticação)
 *   **Frontend:** React, Vite, Zustand, Axios
-*   **Banco de Dados:** Em Memória (Simulado) / [Coloque o banco real se for usar, ex: PostgreSQL, MongoDB]
+*   **Banco de Dados:** Em Memória
 
 ## 🗂️ Índice da Documentação
 
