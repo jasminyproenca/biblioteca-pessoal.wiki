@@ -1,4 +1,4 @@
-# 🔐 História: Cadastro e Autenticação de Usuário (Login)
+# 🔐 Cadastro e Autenticação de Usuário (Login)
 
 ## Descrição funcional
 
