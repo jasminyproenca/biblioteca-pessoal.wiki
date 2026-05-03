@@ -1,4 +1,4 @@
-# Introdução à Liderança de Testes no Contexto Contemporâneo
+# Modelagem, Documentação e Execução de Testes
 
 ## Política de Testes
 A Política de Testes do projeto Biblioteca Pessoal define os objetivos, responsabilidades e normas (ISO-29119) que orientam nosso ciclo de qualidade.
