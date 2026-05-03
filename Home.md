@@ -49,17 +49,17 @@ O **Gestão de Biblioteca Pessoal** é uma aplicação web Fullstack desenvolvid
 ## 🗂️ Índice da Documentação
 
 ### 📌 Visão Geral
-- [[EPIC] Sistema Biblioteca Pessoal]] — Épico principal: escopo, objetivos e critérios de aceite
+- [Sistema Biblioteca Pessoal](https://github.com/jasminyproenca/biblioteca-pessoal/wiki/Sistema-Biblioteca-Pessoal) — Épico principal: escopo, objetivos e critérios de aceite
 
 ### 📖 Histórias de Usuário (User Stories)
-- [[User Story 1 — Cadastro e Login]] — Autenticação e sessão do usuário
-- [[User Story 2 — Gerenciar Livros]] — CRUD completo do acervo
-- [[User Story 3 — Gerenciar Wishlist]] — Lista de desejos com migração
+- [User Story 1 — Cadastro e Login](https://github.com/jasminyproenca/biblioteca-pessoal/wiki/User-Story-1-%E2%80%94-Cadastro-e-Login) — Autenticação e sessão do usuário
+- [User Story 2 — Gerenciar Livros](https://github.com/jasminyproenca/biblioteca-pessoal/wiki/User-Story-2-%E2%80%94-Gerenciar-Livros) — CRUD completo do acervo
+- [User Story 3 — Gerenciar Wishlist](https://github.com/jasminyproenca/biblioteca-pessoal/wiki/User-Story-3-%E2%80%94-Gerenciar-Wishlist) — Lista de desejos com migração
 
 ### 🧪 Qualidade de Software
-- [[Testes e Qualidade de Software]] — Política, Estratégia, Plano e Relatório de Sessão
-- [[Análise de Riscos (PRISMA)]] — Matriz de risco e estratégia baseada em priorização
-- [[Como Executar os Testes]] — Guia prático para rodar Cypress, Supertest e K6
+- [Testes e Qualidade de Software](https://github.com/jasminyproenca/biblioteca-pessoal/wiki/Testes-e-Qualidade-de-Software) — Política, Estratégia, Plano e Relatório de Sessão
+- [Análise de Riscos (PRISMA)](https://github.com/jasminyproenca/biblioteca-pessoal/wiki/An%C3%A1lise-de-Riscos-(PRISMA)) — Matriz de risco e estratégia baseada em priorização
+- [Como Executar os Testes](https://github.com/jasminyproenca/biblioteca-pessoal/wiki/Como-Executar-os-Testes) — Guia prático para rodar Cypress, Supertest e K6
 
 ---
 
