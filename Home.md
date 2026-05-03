@@ -20,7 +20,7 @@ Navegue pelos links abaixo (ou pela barra lateral direita) para entender como o 
 
 ### 📌 Visão Geral
 Visão geral do escopo, requisitos não-funcionais e os grandes objetivos do sistema
-* [[EPIC] Sistema de Gestão de Biblioteca](https://github.com/jasminyproenca/biblioteca-pessoal/wiki/%5BEPIC%5D-Sistema-de-Gest%C3%A3o-de-Biblioteca-Pessoal-com-autentica%C3%A7%C3%A3o-e-controle-de-livros)
+* [[EPIC] Sistema de Gestão de Biblioteca](https://github.com/jasminyproenca/biblioteca-pessoal/wiki/Sistema-Biblioteca-Pessoal)
 
 ### 📖 Histórias de Usuário (User Stories)
 O detalhamento das funcionalidades e regras de negócio:
