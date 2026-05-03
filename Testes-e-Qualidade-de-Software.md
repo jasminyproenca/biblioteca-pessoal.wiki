@@ -55,7 +55,8 @@ A **Estratégia Organizacional** descreve de forma detalhada como os testes são
 8. **Métricas** — Cobertura, densidade de defeitos e taxa de sucesso dos testes automatizados
 
 ### 📎 Documento Anexo
-> **➡️ [Uploading Estratégia Organizacional - Biblioteca Pessoal.pdf…]()**
+> **➡️ [Estratégia Organizacional - Biblioteca Pessoal.pdf](https://github.com/user-attachments/files/27323839/Estrategia.Organizacional.-.Biblioteca.Pessoal.pdf)**
+
 
 ---
 
@@ -73,8 +74,8 @@ O **Plano de Testes Ágil** detalha como as atividades de teste são integradas 
 - 🤝 **Definição de Pronto (DoD)** — Critérios globais aplicados a toda a equipe
 
 ### 📎 Documento Anexo
-> **➡️ [Plano e Estratégia de Testes - Biblioteca Pessoal.pdf](#)**
-> *(Substituir `#` pelo link do arquivo anexado no GitHub)*
+> **➡️ [Plano e Estratégia de Testes - Biblioteca Pessoal.pdf](https://github.com/user-attachments/files/27323863/Plano.e.Estrategia.de.Testes.-.Biblioteca.Pessoal.pdf)**
+
 
 ---
 
