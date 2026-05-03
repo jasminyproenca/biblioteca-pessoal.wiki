@@ -35,8 +35,8 @@ A **Política de Testes** define os objetivos estratégicos, responsabilidades e
 - 📊 Indicadores de sucesso e métricas de acompanhamento
 
 ### 📎 Documento Anexo
-> **➡️ [Política de Testes - Biblioteca Pessoal.pdf](#)**
-> *(Substituir `#` pelo link do arquivo anexado no GitHub)*
+> **➡️ [Política de Testes - Biblioteca Pessoal.pdf](https://github.com/user-attachments/files/27323804/Politica.de.Testes.-.Biblioteca.Pessoal.pdf)**
+
 
 ---
 
@@ -55,10 +55,10 @@ A **Estratégia Organizacional** descreve de forma detalhada como os testes são
 8. **Métricas** — Cobertura, densidade de defeitos e taxa de sucesso dos testes automatizados
 
 ### 📎 Documento Anexo
-> **➡️ [Estratégia Organizacional - Biblioteca Pessoal.pdf](#)**
-> *(Substituir `#` pelo link do arquivo anexado no GitHub)*
+> **➡️ [Uploading Estratégia Organizacional - Biblioteca Pessoal.pdf…]()**
 
 ---
+
 
 ## 📄 3. Plano e Estratégia de Testes no Contexto Ágil
 
