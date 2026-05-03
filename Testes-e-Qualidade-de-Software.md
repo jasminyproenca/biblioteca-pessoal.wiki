@@ -19,6 +19,8 @@ O que o documento cobre (Padrão ISO 29119-3):
 1. Métricas: Cobertura, densidade de defeitos e taxa de sucesso dos testes automatizados.
 
 > Acesse a nossa Estratégia aqui:
+[Estratégia Organizacional - Biblioteca Pessoal.pdf](https://github.com/user-attachments/files/27322185/Estrategia.Organizacional.-.Biblioteca.Pessoal.pdf)
+
 
 ## Plano e Estratégia de Testes no Contexto Ágil
 
