@@ -49,7 +49,7 @@ O **Gestão de Biblioteca Pessoal** é uma aplicação web Fullstack desenvolvid
 ## 🗂️ Índice da Documentação
 
 ### 📌 Visão Geral
-- [[Sistema Biblioteca Pessoal]] — Épico principal: escopo, objetivos e critérios de aceite
+- [[EPIC] Sistema Biblioteca Pessoal]] — Épico principal: escopo, objetivos e critérios de aceite
 
 ### 📖 Histórias de Usuário (User Stories)
 - [[User Story 1 — Cadastro e Login]] — Autenticação e sessão do usuário
