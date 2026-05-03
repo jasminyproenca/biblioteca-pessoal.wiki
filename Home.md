@@ -17,6 +17,9 @@ O **Gestão de Biblioteca Pessoal** é uma aplicação web Fullstack desenvolvid
 
 > Este projeto foi construído como parte do meu portfólio, com forte foco em **boas práticas de engenharia de software**, **arquitetura limpa** e **qualidade de software** (testes E2E, integração e performance).
 
+<img width="276" height="340" alt="Imagem-sistema-Login" src="https://github.com/user-attachments/assets/800fbae0-0e3d-4a3b-93b7-dcadbe9351ef" />
+
+
 ---
 
 ## 🛠️ Stack Tecnológico
