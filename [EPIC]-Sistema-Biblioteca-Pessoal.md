@@ -1,4 +1,4 @@
-# 📦 [EPIC] Sistema Biblioteca Pessoal
+# 📦 Sistema Biblioteca Pessoal
 
 ## Descrição
 
