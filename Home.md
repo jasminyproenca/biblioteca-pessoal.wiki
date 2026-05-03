@@ -49,12 +49,12 @@ O **Gestão de Biblioteca Pessoal** é uma aplicação web Fullstack desenvolvid
 ## 🗂️ Índice da Documentação
 
 ### 📌 Visão Geral
-- [Sistema Biblioteca Pessoal](https://github.com/jasminyproenca/biblioteca-pessoal/wiki/Sistema-Biblioteca-Pessoal) — Épico principal: escopo, objetivos e critérios de aceite
+- [Sistema Biblioteca Pessoal](https://github.com/jasminyproenca/biblioteca-pessoal/wiki/%5BEPIC%5D-Sistema-Biblioteca-Pessoal) — Épico principal: escopo, objetivos e critérios de aceite
 
 ### 📖 Histórias de Usuário (User Stories)
-- [User Story 1 — Cadastro e Login](https://github.com/jasminyproenca/biblioteca-pessoal/wiki/User-Story-1-%E2%80%94-Cadastro-e-Login) — Autenticação e sessão do usuário
-- [User Story 2 — Gerenciar Livros](https://github.com/jasminyproenca/biblioteca-pessoal/wiki/User-Story-2-%E2%80%94-Gerenciar-Livros) — CRUD completo do acervo
-- [User Story 3 — Gerenciar Wishlist](https://github.com/jasminyproenca/biblioteca-pessoal/wiki/User-Story-3-%E2%80%94-Gerenciar-Wishlist) — Lista de desejos com migração
+- [User Story 1: Cadastro e Login](https://github.com/jasminyproenca/biblioteca-pessoal/wiki/%5BUser-Story-1%5D-Cadastro-e-Login) — Autenticação e sessão do usuário
+- [User Story 2: Gerenciar Livros](https://github.com/jasminyproenca/biblioteca-pessoal/wiki/%5BUser-Story-2%5D-Gerenciar-Livros) — CRUD completo do acervo
+- [User Story 3: Gerenciar Wishlist](https://github.com/jasminyproenca/biblioteca-pessoal/wiki/%5BUser-Story-3%5D-Gerenciar-Wishlist) — Lista de desejos com migração
 
 ### 🧪 Qualidade de Software
 - [Testes e Qualidade de Software](https://github.com/jasminyproenca/biblioteca-pessoal/wiki/Testes-e-Qualidade-de-Software) — Política, Estratégia, Plano e Relatório de Sessão
