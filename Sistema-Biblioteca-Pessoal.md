@@ -1,4 +1,5 @@
 ## Descrição:
+Sistema de Gestão de Biblioteca Pessoal com autenticação e controle de livros
 Como usuário da aplicação, quero criar uma conta e gerenciar minha biblioteca pessoal, para organizar meus livros, acompanhar o status das leituras, manter uma lista de desejos e registrar minhas avaliações e resenhas.
 
 
